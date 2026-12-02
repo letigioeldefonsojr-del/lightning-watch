@@ -1,19 +1,174 @@
 {
   "files": [
     {
+      "name": "panahon_lightning_split60min_Dec_01_2026_0001.csv",
+      "row_count": 4310,
+      "size_bytes": 341400
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_0101.csv",
+      "row_count": 9023,
+      "size_bytes": 715160
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_0201.csv",
+      "row_count": 7239,
+      "size_bytes": 573178
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_0301.csv",
+      "row_count": 4194,
+      "size_bytes": 331481
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_0401.csv",
+      "row_count": 2729,
+      "size_bytes": 215357
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_0501.csv",
+      "row_count": 2781,
+      "size_bytes": 218856
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_0701.csv",
+      "row_count": 2654,
+      "size_bytes": 210128
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_0601.csv",
+      "row_count": 2226,
+      "size_bytes": 175867
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_0801.csv",
+      "row_count": 4197,
+      "size_bytes": 332130
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_0901.csv",
+      "row_count": 4107,
+      "size_bytes": 324731
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_1001.csv",
+      "row_count": 4501,
+      "size_bytes": 355554
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_1101.csv",
+      "row_count": 2559,
+      "size_bytes": 202176
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_1201.csv",
+      "row_count": 2306,
+      "size_bytes": 183077
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_1301.csv",
+      "row_count": 2561,
+      "size_bytes": 203098
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_1401.csv",
+      "row_count": 2379,
+      "size_bytes": 188990
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_1501.csv",
+      "row_count": 3375,
+      "size_bytes": 267317
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_1601.csv",
+      "row_count": 3756,
+      "size_bytes": 297371
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_1701.csv",
+      "row_count": 3187,
+      "size_bytes": 251385
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_1801.csv",
+      "row_count": 5255,
+      "size_bytes": 414269
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_1901.csv",
+      "row_count": 5220,
+      "size_bytes": 412171
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_2001.csv",
+      "row_count": 7886,
+      "size_bytes": 622907
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_2101.csv",
+      "row_count": 8468,
+      "size_bytes": 669296
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_2201.csv",
+      "row_count": 5499,
+      "size_bytes": 434098
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_01_2026_2301.csv",
+      "row_count": 4169,
+      "size_bytes": 329227
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_02_2026_0001.csv",
+      "row_count": 4466,
+      "size_bytes": 352868
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_02_2026_0101.csv",
+      "row_count": 5780,
+      "size_bytes": 457535
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_02_2026_0201.csv",
+      "row_count": 5144,
+      "size_bytes": 406976
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_02_2026_0301.csv",
+      "row_count": 6025,
+      "size_bytes": 477140
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_02_2026_0401.csv",
+      "row_count": 6704,
+      "size_bytes": 529316
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_02_2026_0502.csv",
+      "row_count": 5973,
+      "size_bytes": 472142
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_02_2026_0602.csv",
+      "row_count": 3940,
+      "size_bytes": 311616
+    },
+    {
       "name": "panahon_lightning_split60min_Nov_24_2026_1301.csv",
       "row_count": 4323,
       "size_bytes": 340023
     },
     {
       "name": "panahon_lightning_split60min_Nov_24_2026_1401.csv",
-      "row_count": 4271,
-      "size_bytes": 336208
+      "row_count": 4949,
+      "size_bytes": 389638
     },
     {
       "name": "panahon_lightning_split60min_Nov_24_2026_1501.csv",
-      "row_count": 2723,
-      "size_bytes": 213997
+      "row_count": 3142,
+      "size_bytes": 247031
     },
     {
       "name": "panahon_lightning_split60min_Nov_24_2026_1601.csv",
@@ -22,13 +177,18 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_24_2026_1701.csv",
-      "row_count": 3382,
-      "size_bytes": 264998
+      "row_count": 4126,
+      "size_bytes": 323286
     },
     {
       "name": "panahon_lightning_split60min_Nov_24_2026_1801.csv",
-      "row_count": 3782,
-      "size_bytes": 298104
+      "row_count": 4382,
+      "size_bytes": 345467
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_24_2026_2001.csv",
+      "row_count": 2540,
+      "size_bytes": 200081
     },
     {
       "name": "panahon_lightning_split60min_Nov_24_2026_1901.csv",
@@ -36,29 +196,29 @@
       "size_bytes": 213105
     },
     {
-      "name": "panahon_lightning_split60min_Nov_24_2026_2001.csv",
-      "row_count": 2233,
-      "size_bytes": 175966
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_24_2026_2101.csv",
-      "row_count": 1321,
-      "size_bytes": 104140
-    },
-    {
       "name": "panahon_lightning_split60min_Nov_24_2026_2201.csv",
       "row_count": 1742,
       "size_bytes": 137097
     },
     {
-      "name": "panahon_lightning_split60min_Nov_24_2026_2301.csv",
-      "row_count": 916,
-      "size_bytes": 72254
+      "name": "panahon_lightning_split60min_Nov_24_2026_2101.csv",
+      "row_count": 1558,
+      "size_bytes": 122772
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_0001.csv",
-      "row_count": 1632,
-      "size_bytes": 128869
+      "row_count": 1929,
+      "size_bytes": 152394
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_24_2026_2301.csv",
+      "row_count": 1128,
+      "size_bytes": 89005
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_25_2026_0201.csv",
+      "row_count": 1783,
+      "size_bytes": 141210
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_0101.csv",
@@ -66,14 +226,9 @@
       "size_bytes": 215073
     },
     {
-      "name": "panahon_lightning_split60min_Nov_25_2026_0201.csv",
-      "row_count": 1567,
-      "size_bytes": 124141
-    },
-    {
       "name": "panahon_lightning_split60min_Nov_25_2026_0301.csv",
-      "row_count": 1275,
-      "size_bytes": 100780
+      "row_count": 1465,
+      "size_bytes": 115822
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_0401.csv",
@@ -82,13 +237,13 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_0500.csv",
-      "row_count": 750,
-      "size_bytes": 59450
+      "row_count": 1007,
+      "size_bytes": 79845
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_0600.csv",
-      "row_count": 1547,
-      "size_bytes": 122638
+      "row_count": 1809,
+      "size_bytes": 143457
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_0700.csv",
@@ -97,13 +252,13 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_0801.csv",
-      "row_count": 1965,
-      "size_bytes": 155855
+      "row_count": 2619,
+      "size_bytes": 207779
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_0901.csv",
-      "row_count": 2836,
-      "size_bytes": 225278
+      "row_count": 3107,
+      "size_bytes": 246680
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_1001.csv",
@@ -112,13 +267,8 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_1401.csv",
-      "row_count": 3228,
-      "size_bytes": 256846
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_25_2026_1501.csv",
-      "row_count": 2582,
-      "size_bytes": 204876
+      "row_count": 3635,
+      "size_bytes": 289154
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_1601.csv",
@@ -126,19 +276,19 @@
       "size_bytes": 190930
     },
     {
+      "name": "panahon_lightning_split60min_Nov_25_2026_1501.csv",
+      "row_count": 3004,
+      "size_bytes": 238388
+    },
+    {
       "name": "panahon_lightning_split60min_Nov_25_2026_1700.csv",
-      "row_count": 1434,
-      "size_bytes": 112764
+      "row_count": 1653,
+      "size_bytes": 129993
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_1801.csv",
-      "row_count": 1292,
-      "size_bytes": 101387
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_25_2026_1901.csv",
-      "row_count": 852,
-      "size_bytes": 67244
+      "row_count": 1533,
+      "size_bytes": 120413
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_2001.csv",
@@ -147,8 +297,13 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_2101.csv",
-      "row_count": 397,
-      "size_bytes": 31404
+      "row_count": 497,
+      "size_bytes": 39299
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_25_2026_1901.csv",
+      "row_count": 852,
+      "size_bytes": 67244
     },
     {
       "name": "panahon_lightning_split60min_Nov_25_2026_2201.csv",
@@ -156,44 +311,29 @@
       "size_bytes": 102840
     },
     {
-      "name": "panahon_lightning_split60min_Nov_25_2026_2301.csv",
-      "row_count": 1009,
-      "size_bytes": 79887
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_26_2026_0001.csv",
-      "row_count": 1963,
-      "size_bytes": 155725
-    },
-    {
       "name": "panahon_lightning_split60min_Nov_26_2026_0101.csv",
       "row_count": 1072,
       "size_bytes": 84654
     },
     {
-      "name": "panahon_lightning_split60min_Nov_26_2026_0201.csv",
-      "row_count": 527,
-      "size_bytes": 41549
+      "name": "panahon_lightning_split60min_Nov_26_2026_0001.csv",
+      "row_count": 2171,
+      "size_bytes": 172253
     },
     {
-      "name": "panahon_lightning_split60min_Nov_26_2026_0301.csv",
-      "row_count": 395,
-      "size_bytes": 31266
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_26_2026_0401.csv",
-      "row_count": 488,
-      "size_bytes": 38517
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_26_2026_0501.csv",
-      "row_count": 172,
-      "size_bytes": 13579
+      "name": "panahon_lightning_split60min_Nov_25_2026_2301.csv",
+      "row_count": 1216,
+      "size_bytes": 96260
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_0601.csv",
       "row_count": 354,
       "size_bytes": 27960
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_26_2026_0501.csv",
+      "row_count": 172,
+      "size_bytes": 13579
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_0701.csv",
@@ -206,9 +346,24 @@
       "size_bytes": 38531
     },
     {
-      "name": "panahon_lightning_split60min_Nov_26_2026_0901.csv",
-      "row_count": 658,
-      "size_bytes": 52246
+      "name": "panahon_lightning_split60min_Nov_26_2026_0201.csv",
+      "row_count": 527,
+      "size_bytes": 41549
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_26_2026_0401.csv",
+      "row_count": 488,
+      "size_bytes": 38517
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_26_2026_0301.csv",
+      "row_count": 515,
+      "size_bytes": 40706
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_26_2026_1101.csv",
+      "row_count": 1192,
+      "size_bytes": 94871
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_1001.csv",
@@ -216,14 +371,19 @@
       "size_bytes": 34320
     },
     {
-      "name": "panahon_lightning_split60min_Nov_26_2026_1101.csv",
-      "row_count": 990,
-      "size_bytes": 78822
+      "name": "panahon_lightning_split60min_Nov_26_2026_0901.csv",
+      "row_count": 658,
+      "size_bytes": 52246
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_1201.csv",
-      "row_count": 996,
-      "size_bytes": 79370
+      "row_count": 1377,
+      "size_bytes": 109598
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_26_2026_1401.csv",
+      "row_count": 1246,
+      "size_bytes": 98870
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_1301.csv",
@@ -231,14 +391,9 @@
       "size_bytes": 127050
     },
     {
-      "name": "panahon_lightning_split60min_Nov_26_2026_1401.csv",
-      "row_count": 987,
-      "size_bytes": 78360
-    },
-    {
       "name": "panahon_lightning_split60min_Nov_26_2026_1501.csv",
-      "row_count": 1860,
-      "size_bytes": 147100
+      "row_count": 2081,
+      "size_bytes": 164622
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_1601.csv",
@@ -247,8 +402,8 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_1701.csv",
-      "row_count": 1180,
-      "size_bytes": 93575
+      "row_count": 1423,
+      "size_bytes": 112773
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_1801.csv",
@@ -262,13 +417,18 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_2001.csv",
-      "row_count": 1520,
-      "size_bytes": 120192
+      "row_count": 1786,
+      "size_bytes": 141256
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_26_2026_2301.csv",
+      "row_count": 1894,
+      "size_bytes": 149876
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_2101.csv",
-      "row_count": 1225,
-      "size_bytes": 96954
+      "row_count": 1529,
+      "size_bytes": 120971
     },
     {
       "name": "panahon_lightning_split60min_Nov_26_2026_2201.csv",
@@ -276,19 +436,19 @@
       "size_bytes": 91915
     },
     {
-      "name": "panahon_lightning_split60min_Nov_26_2026_2301.csv",
-      "row_count": 1507,
-      "size_bytes": 119271
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_27_2026_0001.csv",
-      "row_count": 1312,
-      "size_bytes": 103737
-    },
-    {
       "name": "panahon_lightning_split60min_Nov_27_2026_0101.csv",
       "row_count": 514,
       "size_bytes": 40566
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_27_2026_0301.csv",
+      "row_count": 329,
+      "size_bytes": 26032
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_27_2026_0001.csv",
+      "row_count": 1426,
+      "size_bytes": 112771
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_0201.csv",
@@ -296,19 +456,14 @@
       "size_bytes": 18115
     },
     {
-      "name": "panahon_lightning_split60min_Nov_27_2026_0301.csv",
-      "row_count": 241,
-      "size_bytes": 19123
-    },
-    {
       "name": "panahon_lightning_split60min_Nov_27_2026_0401.csv",
       "row_count": 687,
       "size_bytes": 54216
     },
     {
-      "name": "panahon_lightning_split60min_Nov_27_2026_0501.csv",
-      "row_count": 690,
-      "size_bytes": 54367
+      "name": "panahon_lightning_split60min_Nov_27_2026_0801.csv",
+      "row_count": 1528,
+      "size_bytes": 121277
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_0601.csv",
@@ -321,14 +476,9 @@
       "size_bytes": 82609
     },
     {
-      "name": "panahon_lightning_split60min_Nov_27_2026_0801.csv",
-      "row_count": 1528,
-      "size_bytes": 121277
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_27_2026_0901.csv",
-      "row_count": 1140,
-      "size_bytes": 90726
+      "name": "panahon_lightning_split60min_Nov_27_2026_0501.csv",
+      "row_count": 825,
+      "size_bytes": 65034
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_1001.csv",
@@ -336,14 +486,19 @@
       "size_bytes": 137990
     },
     {
+      "name": "panahon_lightning_split60min_Nov_27_2026_0901.csv",
+      "row_count": 1140,
+      "size_bytes": 90726
+    },
+    {
       "name": "panahon_lightning_split60min_Nov_27_2026_1101.csv",
-      "row_count": 1559,
-      "size_bytes": 124143
+      "row_count": 1936,
+      "size_bytes": 154273
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_1201.csv",
-      "row_count": 3066,
-      "size_bytes": 244242
+      "row_count": 3833,
+      "size_bytes": 305283
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_1301.csv",
@@ -352,13 +507,8 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_1401.csv",
-      "row_count": 2399,
-      "size_bytes": 190678
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_27_2026_1501.csv",
-      "row_count": 1782,
-      "size_bytes": 141453
+      "row_count": 2711,
+      "size_bytes": 215391
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_1601.csv",
@@ -366,14 +516,19 @@
       "size_bytes": 149166
     },
     {
+      "name": "panahon_lightning_split60min_Nov_27_2026_1501.csv",
+      "row_count": 2065,
+      "size_bytes": 163921
+    },
+    {
       "name": "panahon_lightning_split60min_Nov_27_2026_1701.csv",
-      "row_count": 1067,
-      "size_bytes": 84495
+      "row_count": 1478,
+      "size_bytes": 116971
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_1801.csv",
-      "row_count": 2969,
-      "size_bytes": 234901
+      "row_count": 3584,
+      "size_bytes": 283495
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_1901.csv",
@@ -381,14 +536,14 @@
       "size_bytes": 144208
     },
     {
-      "name": "panahon_lightning_split60min_Nov_27_2026_2001.csv",
-      "row_count": 1640,
-      "size_bytes": 129582
+      "name": "panahon_lightning_split60min_Nov_27_2026_2101.csv",
+      "row_count": 2264,
+      "size_bytes": 178743
     },
     {
-      "name": "panahon_lightning_split60min_Nov_27_2026_2101.csv",
-      "row_count": 1877,
-      "size_bytes": 148232
+      "name": "panahon_lightning_split60min_Nov_27_2026_2001.csv",
+      "row_count": 2060,
+      "size_bytes": 162725
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_2201.csv",
@@ -397,13 +552,13 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_27_2026_2301.csv",
-      "row_count": 2487,
-      "size_bytes": 196598
+      "row_count": 2982,
+      "size_bytes": 235705
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_0001.csv",
-      "row_count": 2182,
-      "size_bytes": 172524
+      "row_count": 2609,
+      "size_bytes": 206331
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_0101.csv",
@@ -412,13 +567,13 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_0201.csv",
-      "row_count": 3301,
-      "size_bytes": 263491
+      "row_count": 3785,
+      "size_bytes": 302071
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_0301.csv",
-      "row_count": 2445,
-      "size_bytes": 195016
+      "row_count": 2724,
+      "size_bytes": 217168
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_0401.csv",
@@ -427,8 +582,13 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_0501.csv",
-      "row_count": 1091,
-      "size_bytes": 86418
+      "row_count": 1213,
+      "size_bytes": 96058
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_28_2026_1001.csv",
+      "row_count": 409,
+      "size_bytes": 32365
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_0601.csv",
@@ -446,24 +606,14 @@
       "size_bytes": 50726
     },
     {
-      "name": "panahon_lightning_split60min_Nov_28_2026_0901.csv",
-      "row_count": 414,
-      "size_bytes": 32762
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_28_2026_1001.csv",
-      "row_count": 409,
-      "size_bytes": 32365
-    },
-    {
       "name": "panahon_lightning_split60min_Nov_28_2026_1101.csv",
       "row_count": 147,
       "size_bytes": 11714
     },
     {
-      "name": "panahon_lightning_split60min_Nov_28_2026_1201.csv",
-      "row_count": 566,
-      "size_bytes": 45029
+      "name": "panahon_lightning_split60min_Nov_28_2026_0901.csv",
+      "row_count": 490,
+      "size_bytes": 38748
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_1301.csv",
@@ -471,9 +621,9 @@
       "size_bytes": 12411
     },
     {
-      "name": "panahon_lightning_split60min_Nov_28_2026_1401.csv",
-      "row_count": 385,
-      "size_bytes": 30663
+      "name": "panahon_lightning_split60min_Nov_28_2026_1201.csv",
+      "row_count": 566,
+      "size_bytes": 45029
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_1501.csv",
@@ -486,14 +636,19 @@
       "size_bytes": 64094
     },
     {
+      "name": "panahon_lightning_split60min_Nov_28_2026_1401.csv",
+      "row_count": 445,
+      "size_bytes": 35415
+    },
+    {
       "name": "panahon_lightning_split60min_Nov_28_2026_1701.csv",
-      "row_count": 868,
-      "size_bytes": 68458
+      "row_count": 1046,
+      "size_bytes": 82489
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_1801.csv",
-      "row_count": 1304,
-      "size_bytes": 103276
+      "row_count": 1685,
+      "size_bytes": 133524
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_1901.csv",
@@ -502,28 +657,28 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_2001.csv",
-      "row_count": 2419,
-      "size_bytes": 191087
+      "row_count": 3035,
+      "size_bytes": 239854
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_2101.csv",
-      "row_count": 1870,
-      "size_bytes": 147977
+      "row_count": 2229,
+      "size_bytes": 176382
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_28_2026_2301.csv",
+      "row_count": 1510,
+      "size_bytes": 119932
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_29_2026_0001.csv",
+      "row_count": 1380,
+      "size_bytes": 109533
     },
     {
       "name": "panahon_lightning_split60min_Nov_28_2026_2201.csv",
       "row_count": 2865,
       "size_bytes": 227278
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_28_2026_2301.csv",
-      "row_count": 1168,
-      "size_bytes": 92725
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_29_2026_0001.csv",
-      "row_count": 1223,
-      "size_bytes": 97103
     },
     {
       "name": "panahon_lightning_split60min_Nov_29_2026_0101.csv",
@@ -532,13 +687,13 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_29_2026_0201.csv",
-      "row_count": 1207,
-      "size_bytes": 95964
+      "row_count": 1592,
+      "size_bytes": 126588
     },
     {
-      "name": "panahon_lightning_split60min_Nov_29_2026_0301.csv",
-      "row_count": 1130,
-      "size_bytes": 89976
+      "name": "panahon_lightning_split60min_Nov_29_2026_0901.csv",
+      "row_count": 408,
+      "size_bytes": 32370
     },
     {
       "name": "panahon_lightning_split60min_Nov_29_2026_0401.csv",
@@ -551,14 +706,9 @@
       "size_bytes": 36971
     },
     {
-      "name": "panahon_lightning_split60min_Nov_29_2026_0901.csv",
-      "row_count": 408,
-      "size_bytes": 32370
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_29_2026_1001.csv",
-      "row_count": 337,
-      "size_bytes": 26888
+      "name": "panahon_lightning_split60min_Nov_29_2026_0301.csv",
+      "row_count": 1322,
+      "size_bytes": 105237
     },
     {
       "name": "panahon_lightning_split60min_Nov_29_2026_1101.csv",
@@ -566,9 +716,9 @@
       "size_bytes": 25119
     },
     {
-      "name": "panahon_lightning_split60min_Nov_29_2026_1201.csv",
-      "row_count": 619,
-      "size_bytes": 49208
+      "name": "panahon_lightning_split60min_Nov_29_2026_1001.csv",
+      "row_count": 337,
+      "size_bytes": 26888
     },
     {
       "name": "panahon_lightning_split60min_Nov_29_2026_1301.csv",
@@ -576,14 +726,14 @@
       "size_bytes": 86446
     },
     {
-      "name": "panahon_lightning_split60min_Nov_29_2026_1401.csv",
-      "row_count": 1387,
-      "size_bytes": 110317
+      "name": "panahon_lightning_split60min_Nov_29_2026_1201.csv",
+      "row_count": 795,
+      "size_bytes": 63183
     },
     {
       "name": "panahon_lightning_split60min_Nov_29_2026_1501.csv",
-      "row_count": 871,
-      "size_bytes": 69207
+      "row_count": 982,
+      "size_bytes": 77993
     },
     {
       "name": "panahon_lightning_split60min_Nov_29_2026_1601.csv",
@@ -596,9 +746,9 @@
       "size_bytes": 44138
     },
     {
-      "name": "panahon_lightning_split60min_Nov_29_2026_1801.csv",
-      "row_count": 576,
-      "size_bytes": 45122
+      "name": "panahon_lightning_split60min_Nov_29_2026_1401.csv",
+      "row_count": 1618,
+      "size_bytes": 128673
     },
     {
       "name": "panahon_lightning_split60min_Nov_29_2026_1901.csv",
@@ -606,19 +756,9 @@
       "size_bytes": 45535
     },
     {
-      "name": "panahon_lightning_split60min_Nov_29_2026_2001.csv",
-      "row_count": 442,
-      "size_bytes": 34760
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_29_2026_2101.csv",
-      "row_count": 204,
-      "size_bytes": 16146
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_29_2026_2201.csv",
-      "row_count": 250,
-      "size_bytes": 19709
+      "name": "panahon_lightning_split60min_Nov_30_2026_0201.csv",
+      "row_count": 349,
+      "size_bytes": 27733
     },
     {
       "name": "panahon_lightning_split60min_Nov_29_2026_2301.csv",
@@ -626,9 +766,29 @@
       "size_bytes": 27073
     },
     {
+      "name": "panahon_lightning_split60min_Nov_29_2026_2001.csv",
+      "row_count": 442,
+      "size_bytes": 34760
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_29_2026_1801.csv",
+      "row_count": 662,
+      "size_bytes": 51830
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_29_2026_2101.csv",
+      "row_count": 231,
+      "size_bytes": 18291
+    },
+    {
       "name": "panahon_lightning_split60min_Nov_30_2026_0001.csv",
-      "row_count": 230,
-      "size_bytes": 18221
+      "row_count": 309,
+      "size_bytes": 24428
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_29_2026_2201.csv",
+      "row_count": 250,
+      "size_bytes": 19709
     },
     {
       "name": "panahon_lightning_split60min_Nov_30_2026_0101.csv",
@@ -636,14 +796,14 @@
       "size_bytes": 28689
     },
     {
-      "name": "panahon_lightning_split60min_Nov_30_2026_0201.csv",
-      "row_count": 349,
-      "size_bytes": 27733
+      "name": "panahon_lightning_split60min_Nov_30_2026_0901.csv",
+      "row_count": 1061,
+      "size_bytes": 84670
     },
     {
       "name": "panahon_lightning_split60min_Nov_30_2026_0301.csv",
-      "row_count": 506,
-      "size_bytes": 40044
+      "row_count": 609,
+      "size_bytes": 48226
     },
     {
       "name": "panahon_lightning_split60min_Nov_30_2026_0401.csv",
@@ -656,19 +816,9 @@
       "size_bytes": 18129
     },
     {
-      "name": "panahon_lightning_split60min_Nov_30_2026_0901.csv",
-      "row_count": 834,
-      "size_bytes": 66537
-    },
-    {
       "name": "panahon_lightning_split60min_Nov_30_2026_1001.csv",
       "row_count": 634,
       "size_bytes": 51066
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_30_2026_1101.csv",
-      "row_count": 740,
-      "size_bytes": 59395
     },
     {
       "name": "panahon_lightning_split60min_Nov_30_2026_1201.csv",
@@ -676,19 +826,29 @@
       "size_bytes": 51187
     },
     {
+      "name": "panahon_lightning_split60min_Nov_30_2026_1101.csv",
+      "row_count": 740,
+      "size_bytes": 59395
+    },
+    {
+      "name": "panahon_lightning_split60min_Nov_30_2026_1401.csv",
+      "row_count": 1097,
+      "size_bytes": 87552
+    },
+    {
       "name": "panahon_lightning_split60min_Nov_30_2026_1301.csv",
       "row_count": 959,
       "size_bytes": 76637
     },
     {
-      "name": "panahon_lightning_split60min_Nov_30_2026_1401.csv",
-      "row_count": 956,
-      "size_bytes": 76321
+      "name": "panahon_lightning_split60min_Nov_30_2026_1701.csv",
+      "row_count": 1292,
+      "size_bytes": 102128
     },
     {
       "name": "panahon_lightning_split60min_Nov_30_2026_1501.csv",
-      "row_count": 848,
-      "size_bytes": 67498
+      "row_count": 1054,
+      "size_bytes": 83903
     },
     {
       "name": "panahon_lightning_split60min_Nov_30_2026_1601.csv",
@@ -696,29 +856,24 @@
       "size_bytes": 77963
     },
     {
-      "name": "panahon_lightning_split60min_Nov_30_2026_1701.csv",
-      "row_count": 1009,
-      "size_bytes": 79758
-    },
-    {
-      "name": "panahon_lightning_split60min_Nov_30_2026_1801.csv",
-      "row_count": 1186,
-      "size_bytes": 93229
-    },
-    {
       "name": "panahon_lightning_split60min_Nov_30_2026_1901.csv",
       "row_count": 2424,
       "size_bytes": 191287
     },
     {
+      "name": "panahon_lightning_split60min_Nov_30_2026_1801.csv",
+      "row_count": 1557,
+      "size_bytes": 122319
+    },
+    {
       "name": "panahon_lightning_split60min_Nov_30_2026_2001.csv",
-      "row_count": 1326,
-      "size_bytes": 104552
+      "row_count": 1537,
+      "size_bytes": 121186
     },
     {
       "name": "panahon_lightning_split60min_Nov_30_2026_2101.csv",
-      "row_count": 1530,
-      "size_bytes": 120607
+      "row_count": 1716,
+      "size_bytes": 135276
     },
     {
       "name": "panahon_lightning_split60min_Nov_30_2026_2201.csv",
@@ -727,169 +882,19 @@
     },
     {
       "name": "panahon_lightning_split60min_Nov_30_2026_2301.csv",
-      "row_count": 2098,
-      "size_bytes": 165733
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_0001.csv",
-      "row_count": 3546,
-      "size_bytes": 280986
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_0101.csv",
-      "row_count": 9023,
-      "size_bytes": 715160
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_0201.csv",
-      "row_count": 6590,
-      "size_bytes": 521882
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_0301.csv",
-      "row_count": 3538,
-      "size_bytes": 279673
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_0401.csv",
-      "row_count": 2729,
-      "size_bytes": 215357
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_0501.csv",
-      "row_count": 2781,
-      "size_bytes": 218856
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_0601.csv",
-      "row_count": 1644,
-      "size_bytes": 129792
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_0701.csv",
-      "row_count": 2654,
-      "size_bytes": 210128
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_0801.csv",
-      "row_count": 3643,
-      "size_bytes": 288297
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_0901.csv",
-      "row_count": 3573,
-      "size_bytes": 282437
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_1001.csv",
-      "row_count": 4501,
-      "size_bytes": 355554
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_1101.csv",
-      "row_count": 2559,
-      "size_bytes": 202176
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_1201.csv",
-      "row_count": 1939,
-      "size_bytes": 153927
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_1301.csv",
-      "row_count": 2561,
-      "size_bytes": 203098
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_1401.csv",
-      "row_count": 1925,
-      "size_bytes": 152845
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_1501.csv",
-      "row_count": 2826,
-      "size_bytes": 223933
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_1601.csv",
-      "row_count": 3756,
-      "size_bytes": 297371
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_1701.csv",
-      "row_count": 2608,
-      "size_bytes": 205668
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_1801.csv",
-      "row_count": 4633,
-      "size_bytes": 365229
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_1901.csv",
-      "row_count": 5220,
-      "size_bytes": 412171
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_2001.csv",
-      "row_count": 6525,
-      "size_bytes": 515417
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_2101.csv",
-      "row_count": 7349,
-      "size_bytes": 580784
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_2201.csv",
-      "row_count": 5499,
-      "size_bytes": 434098
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_01_2026_2301.csv",
-      "row_count": 3614,
-      "size_bytes": 285401
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_02_2026_0001.csv",
-      "row_count": 3880,
-      "size_bytes": 306500
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_02_2026_0101.csv",
-      "row_count": 5780,
-      "size_bytes": 457535
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_02_2026_0201.csv",
-      "row_count": 4485,
-      "size_bytes": 354810
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_02_2026_0301.csv",
-      "row_count": 5108,
-      "size_bytes": 404691
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_02_2026_0401.csv",
-      "row_count": 6704,
-      "size_bytes": 529316
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_02_2026_0502.csv",
-      "row_count": 5085,
-      "size_bytes": 401980
-    },
-    {
-      "name": "panahon_lightning_split60min_Dec_02_2026_0602.csv",
-      "row_count": 3349,
-      "size_bytes": 265096
+      "row_count": 2709,
+      "size_bytes": 214163
     },
     {
       "name": "panahon_lightning_split60min_Dec_02_2026_0702.csv",
       "row_count": 3206,
       "size_bytes": 253364
+    },
+    {
+      "name": "panahon_lightning_split60min_Dec_02_2026_0801.csv",
+      "row_count": 609,
+      "size_bytes": 47988
     }
   ],
-  "generated_at": "2026-12-02T00:00:30.920784+00:00"
+  "generated_at": "2026-12-02T00:11:17.329371+00:00"
 }
