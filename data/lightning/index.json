@@ -1212,9 +1212,9 @@
     },
     {
       "name": "panahon_lightning_split60min_Dec_05_2026_0601.csv",
-      "row_count": 8,
-      "size_bytes": 706
+      "row_count": 232,
+      "size_bytes": 18433
     }
   ],
-  "generated_at": "2026-12-04T22:01:29.064314+00:00"
+  "generated_at": "2026-12-04T22:11:31.205567+00:00"
 }
