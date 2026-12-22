@@ -1,0 +1,3 @@
+timestamp,latitude,longitude,type,amplitude_ka,height_m,num_sensors
+2026-12-22T00:26:10.656199543Z,5.104999,122.166509,Cloud to Cloud,4843,18399,5
+2026-12-22T00:26:10.658983358Z,5.141555,122.14186,Cloud to Cloud,7968,19107,6
