@@ -1,0 +1,4 @@
+timestamp,latitude,longitude,type,amplitude_ka,height_m,num_sensors
+2027-01-01T20:16:37.116638142Z,3.181945,117.373182,Cloud to Ground,20584,0,12
+2027-01-01T20:16:37.117271523Z,3.182651,117.374552,Cloud to Ground,24746,0,15
+2027-01-01T20:16:37.117788128Z,3.156965,117.303169,Cloud to Ground,25367,0,7
