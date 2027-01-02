@@ -69,6 +69,10 @@ on:
         description: 'Max minutes to run (leave as 178 for a real run; use something small like 5 to smoke-test)'
         required: false
         default: '178'
+      retry:
+        description: 'Internal: how many times this 3-hour slot has already been restarted after a failure (leave as 0)'
+        required: false
+        default: '0'
 
 # Never run two of these at once -- if a manual test run overlaps a
 # scheduled one, let the one already running finish rather than racing
@@ -79,6 +83,8 @@ concurrency:
 
 permissions:
   contents: write
+  # Lets the "Restart on a fresh runner" step below start a new run.
+  actions: write
 
 jobs:
   watch:
@@ -162,3 +168,36 @@ jobs:
             --interval 60 \
             --lightning-source panahon \
             --insecure
+
+      # When the watcher dies early, the usual cause (every failed run from
+      # Oct-Dec 2026) is that this particular GitHub runner can't reach
+      # ws.panahon.gov.ph at all -- every connect attempt times out, so the
+      # watcher gives up after ~15 minutes of retries. Without this step the
+      # rest of the 3-hour slot was simply lost until the next scheduled run.
+      # A brand-new run lands on a different runner (different IP), which
+      # normally gets through, so: start one straight away, told to stop just
+      # before the next scheduled slot so the 3-hour rhythm stays intact.
+      # Capped at 4 restarts per slot so a real outage can't loop forever.
+      - name: Restart on a fresh runner if the watcher died early
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RETRY: ${{ github.event.inputs.retry || '0' }}
+        run: |
+          now_min=$(( 10#$(date -u +%H) * 60 + 10#$(date -u +%M) ))
+          left=$(( 180 - now_min % 180 ))   # minutes until the next 00/03/06/.../21 UTC slot
+          run_for=$(( left - 3 ))
+          if [ "$RETRY" -ge 4 ]; then
+            echo "Already restarted $RETRY times in this slot -- leaving it to the next scheduled run."
+            exit 0
+          fi
+          if [ "$run_for" -lt 15 ]; then
+            echo "Only $left min left before the next scheduled run -- not worth a restart."
+            exit 0
+          fi
+          echo "Starting a fresh run for $run_for min (restart $((RETRY + 1)) of 4)."
+          gh workflow run lightning-watch.yml \
+            --repo "${{ github.repository }}" \
+            --ref "${{ github.ref_name }}" \
+            -f max_minutes="$run_for" \
+            -f retry="$((RETRY + 1))"
